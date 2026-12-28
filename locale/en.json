@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Plugin integrity guard",
+    "description": "Checks SHA-256 and MD5 fingerprints of a plugin package before DSH activates an installation or update. Strict is the default: an unpinned or mismatched package is removed before it loads; tofu records the first version and compares later installs; monitor only logs warnings. Use the plugin_integrity tool to inspect, verify, hash, or pin fingerprints."
+  }
+}

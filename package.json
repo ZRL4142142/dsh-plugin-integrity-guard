@@ -1,0 +1,54 @@
+{
+  "name": "dsh-plugin-integrity-guard",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Checks SHA-256 and MD5 fingerprints of plugin packages before DSH activates an install or update.",
+  "license": "MIT",
+  "author": "ZRL4142142",
+  "homepage": "https://github.com/ZRL4142142/dsh-plugin-integrity-guard",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZRL4142142/dsh-plugin-integrity-guard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ZRL4142142/dsh-plugin-integrity-guard/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "integrity",
+    "checksum",
+    "sha256",
+    "md5",
+    "security"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "test"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

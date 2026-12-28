@@ -1,0 +1,8 @@
+- insert:
+    - id: dsh-plugin-integrity-guard
+      name: 'dsh-plugin-integrity-guard'
+      config:
+        mode: strict
+        manifest: plugin-checksums.json
+        verifyOnStartup: true
+        baselineOnFirstRun: true
